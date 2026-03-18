@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Feedback</title>
+    <style>
+        .form-container {
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            margin-top: 40px;
+            background-color: rgb(92, 223, 233);
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        .form-container label{
+            font-weight:bold;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <div class="page-wrapper">
+    <h1 class="page-title">Feedback Form</h1>
+
+    
+   <form action="submit.html" method="get" target="_self" class="form-container">
+
+    <label for="name">Student Name:</label>
+    <input type="text" id="name" name="studentName" placeholder="Name" required>
+    <br><br>
+
+    <label for="email">University Email:</label>
+    <input type="email" id="email" name="email"
+           pattern="[a-z0-9._%+-]+@geu\.ac\.in"
+           placeholder="email@geu.ac.in" required>
+    <br><br>
+
+    <label for="course">Course:</label>
+    <select id="course" name="course" required>
+        <option value="">--Select Course--</option>
+        <option value="Data Science">Data Science</option>
+        <option value="Machine Learning">Machine Learning</option>
+        <option value="Cloud Computing">Cloud Computing</option>
+        <option value="DevOps">DevOps</option>
+        <option value="DevOps">Full Stack Web Development</option>
+        <option value="Artificial Intelligence">Artificial Intelligence</option>
+    </select>
+    <br><br>
+
+    <label for="feedback">Feedback/Comments:</label><br>
+    <textarea id="feedback" name="feedback" rows="5" placeholder="Write your feedback" required></textarea>
+    <br><br>
+
+    <input type="submit" value="Submit"
+           style="background-color: orange; color: white; font-weight: bold; padding:10px; border:none;">
+
+</form>
+</div>
+
+</body>
+</html>

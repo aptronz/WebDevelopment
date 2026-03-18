@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <title>Creative Solutions</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        
+        .container {
+            display: grid;
+            grid-template-rows: 20vh 80vh;
+        }
+
+        
+        header {
+            background: #c9e8f0;
+            text-align: center;
+            padding: 20px;
+            position : relative;
+        }
+        header img{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            height: 60px
+        }
+
+        
+        .main {
+            display: grid;
+            grid-template-columns: 25% 75%;
+        }
+
+        nav {
+            background: #558595;
+            padding: 20px;
+        }
+
+        nav a {
+            display: block;
+            margin: 10px 0;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+        }
+    </style>
+
+    <script>
+        function loadContent(type) {
+            let content = document.getElementById("content");
+
+            if (type === "about") {
+                content.innerHTML = `
+                    <h2>About Us</h2>
+                    <p>We provide innovative and creative IT solutions.</p>`;
+                     <h2><b><u>About Us</u></b></h2> 
+        <p>Creative Solutions is a leading IT company providing innovative software development , digital 
+consulting cloud services,and AI-driven solutions.</p> 
+        <p>We aim to empower businesses with modern technology and future-ready digital systems.</p> 
+        <p>Our team consists of skilled developers, designers, and technology experts who work  
+        collaboratively to turn ideas into powerful, scalable, and user-friendly solutions.</p> 
+            }
+            else if (type === "products") {
+                content.innerHTML = `
+                    <h2>Products</h2>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Mobile Applications</li>
+                        <li>Cloud Solutions</li>
+                        <li>AI Models</li>
+                        <li>Computer Repairs</li>
+                    </ul>`;
+            }
+            else if (type === "announcements") {
+                content.innerHTML = `
+                    <h2>Announcements</h2>
+                    <p>New services launching soon!</p>`;
+            }
+            else if (type === "contact") {
+                content.innerHTML = `
+                    <h2>Contact Us</h2>
+                    <p>Email: creativesolutions@gmail.com</p>
+                    <p>Phone: +91 954683XXXX</p>`;
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+<div class="container">
+
+    
+    <header>
+
+        <h1>Creative Solutions</h1>
+        <p><b>Innovative Business and Tech Solutions</b></p>
+        <img src= "D:\WebDev\lab\logocreative.png" alt ="logo">
+    </header>
+
+    
+    <div class="main">
+
+        
+        <nav>
+            <h3>Menu</h3>
+            <a href="#" onclick="loadContent('about')">About Us</a>
+            <a href="#" onclick="loadContent('products')">Products</a>
+            <a href="#" onclick="loadContent('announcements')">Announcements</a>
+            <a href="#" onclick="loadContent('contact')">Contact</a>
+        </nav>
+
+       
+        <section id="content">
+            <h2>Welcome</h2>
+            <p>Select a menu option to view content.</p>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>

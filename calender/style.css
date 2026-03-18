@@ -1,0 +1,62 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fda3e2, #1cc88a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main Container (your div) */
+body>div {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 400px;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Dropdown Styling */
+select {
+    padding: 6px 10px;
+    margin: 10px 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+}
+table,
+th,
+td,
+tr {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 0.5em;
+}
